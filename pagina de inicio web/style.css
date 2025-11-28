@@ -1,0 +1,231 @@
+header{
+	display: flex;
+	height: 70px;
+	background-image: url('./Imágenes/banner2.jpg');
+	justify-content: space-between;
+	align-items: center;
+	padding: 10px;
+}
+
+.Logo{
+	display: flex;
+	align-items: center;
+}
+
+.Logo img{
+	height: 50px;
+	margin-right: 10px;
+}
+body{
+	font-family: sans-serif;
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: sans-serif;
+}
+	a{
+		text-decoration: none;
+		color: white;
+	}
+	section{
+		display: flex;
+		height: 500px;
+
+		justify-content: center;
+	}
+	.inicio{
+		margin: 25px;
+		margin-bottom: 25px;
+
+	}
+	.titulo{
+		font-size: 65px;
+		margin: 15px;
+		color: black;
+		text-align: center;
+	}
+	.subtitulo{
+		margin: 10px;
+		font-size: 25px;
+
+	}
+	.textoimg{
+		margin: none;
+		height: 350px;
+		align-items: right;
+
+	}
+	.relleno1{
+		margin: 15px;
+		height: 300px;
+		align-items:
+		 center;
+		margin-left: 25px;
+
+	}
+	.textinfo{
+		font-size: 20px;
+		margin left: 30px;
+		margin-right: 30px;
+		margin: 25px;
+		text-align: left;
+	}
+	.Productos{
+		margin: 30px;
+		height: 350px;
+		text-align: right;
+	}
+	.titulo2{
+		margin: 20px;
+		font-size: 50px;
+		text-align: left;
+
+	}
+	.pie{
+		color: white;
+		text-shadow: none;
+		text-align: center;
+	}
+	.Productos{
+		text-align: center;
+		margin: 10px;
+	}
+	div.Productos{
+		margin: 10px 20px;
+		box-shadow: 0 4px 0 yellow, 0 6px 20px 0 rgba(0,0,0,0.19);
+		float: left;
+		background: yellow;
+		width: 350px;
+	}
+	div.Productos img{
+		width: 250px;
+		height: auto;	
+	}
+	div.Productos:hover{
+		line-height: none;
+		transform: rotate(-3deg);
+	}
+	div.pie{
+		text-align: center;
+		padding: 10px;
+	}
+	form{
+		/* Centrar el formulario en la página */
+		margin: 0 auto;
+		width: 400px;
+		/* Esquema del formulario */
+		padding: 1em;
+		border: 1px solid #CCC;
+		border-radius: 1em;
+	}
+	ul {
+		list-style: none;
+		padding: 0;
+		margin: 0;
+	}
+	form li+li{
+		margin-top: 1em;
+	}
+	label{
+		/* Tamaño y alineación uniforme */
+		display: inline-block;
+		width: 90px;
+		text-align: right;
+	}
+	input,
+	textarea{
+		/* Para asegurarse de que todos los campos de texto tienen la misma configuración de letra
+		Por defecto, las áreas de texto tienen un tipo de letra monoespaciada*/
+		font: 1em sans-serif;
+		/* Tamaño uniforme del campo de texto */
+		width: 300px;
+		box-sizing: border-box;
+
+		/* Hacer coincidir los bordes del campo del formulario */
+		border: 1px solid #999;
+	}
+
+	input:focus,
+	textarea:focus{
+		/* Destacado adicional para elementos que tienen el cursor */
+		border-color: #000;
+	}
+
+	textarea{
+		/* Alinear los campos de texto multilinea con sus etiquetas */
+		vertical-align: top;
+		/* Proporcionar espacio para escribir texto */
+		height: 5em;
+	}
+	.button{
+		/* Alinear los botones con los campos de texto */
+		padding-left: 90px; /*mismo tamaño de la etiqueta*/
+	}
+	button{
+		/* Este margen adicional representa aproximadamente el mismo espacio que el espacio entre las etiqutas y sus campos de texto */
+		margin-left: .5em;
+	}
+	.contacto{
+		font-size: 17px;
+		text-align: center;
+	}
+	.parrafo{
+		width: 800px;
+		padding: 10px 10px;
+		font-size: 17px;
+		line-height: 1.5;
+		margin left: 15px;
+		text-align: justify;
+
+
+	}
+	.parrafo img{
+		width: 500px;
+		float: left;
+		margin right: 30px;
+		margin: 20px;
+		
+	}
+footer{
+
+	background: black;
+	margin: auto;
+	color: white;
+	text-align: left;
+	width: 100%;
+	position: absolute;
+
+}
+.fondito{
+	background-color: blue;
+}
+.mm3{
+		width: 600px;
+		padding: 10px 10px;
+		font-size: 20px;
+		line-height: 1.5;
+		margin left: 15px;
+		text-align: justify;
+		color: purple;
+		
+	}
+
+.mm2 img{ 
+	width: 300px;
+		float: left;
+		margin right: 10px;
+		margin: 10px;
+	
+}
+.mn1{
+	width: 600px;
+		padding: 10px 10px;
+		font-size: 20px;
+		line-height: 1.5;
+		margin left: 15px;
+		text-align: justify;
+		color: purple;
+
+
+
+
